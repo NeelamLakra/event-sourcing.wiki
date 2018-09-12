@@ -4,7 +4,10 @@ For Local you'll need some pre-requisites:
 
 * `sbt run`
 
+To build docker image:
+
 * `sbt docker:publishLocal`
+To run docker image:
 
 * `docker run --network host deepcortex/baile:0.1.0-SNAPSHOT `
 
