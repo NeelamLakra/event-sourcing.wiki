@@ -1,4 +1,4 @@
-[Steps to run Baile on local](https://github.com/NeelamLakra/event-sourcing/wiki/Steps-to-Run-Baile-on-local-using-Docker/_edit)For Local you'll need some pre-requisites:
+For Local you'll need some pre-requisites:
 
 * `Set your AWS credentials in env.(ACCESS_KEY, SECRET_KEY)`
 
