@@ -2,7 +2,7 @@
 
 * `sbt run`
 
-> Baile uses sbt-native-packager  to build packages:
+Baile uses **sbt-native-packager** to build packages:
 
 To build docker image:
 
