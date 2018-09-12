@@ -2,6 +2,8 @@
 
 * `sbt run`
 
+> Baile uses sbt-native-packager>  to build packages:
+
 To build docker image:
 
 * `sbt docker:publishLocal`
