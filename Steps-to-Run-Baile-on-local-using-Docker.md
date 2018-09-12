@@ -1,4 +1,4 @@
-> **Setup For Your local machine.**> 
+  **Setup For Your local machine.** 
 1. Set your AWS credentials in env.(ACCESS_KEY, SECRET_KEY).
 2. sbt run.
 3.**To build docker image:**
