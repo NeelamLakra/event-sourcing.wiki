@@ -8,7 +8,7 @@ To build docker image:
 
 To run docker image:
 
-    docker run --network host image
+    docker run --network host docker_image
 
 * `docker run --network host deepcortex/baile:0.1.0-SNAPSHOT `
 
