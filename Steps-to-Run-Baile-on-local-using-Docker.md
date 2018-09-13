@@ -1,4 +1,5 @@
 **For Local you'll need some pre-requisites:**
+* `set your AWS credentials(ACCESS_KEY, ACCESS_SECRET_KEY)`
 
 * `sbt run`
 
